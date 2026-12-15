@@ -5,9 +5,9 @@
  * - Bản mới được tải ngầm, chỉ áp dụng khi anh bấm "Cập nhật ngay".
  * Hai dòng VERSION và PRECACHE được scripts/finish-build.mjs điền khi đóng gói.
  */
-const VERSION = '1.7.0-4135b304df';
+const VERSION = '1.7.1-8de081eba7';
 const PRECACHE = [
-  "./assets/index-DBRdvS-t.js",
+  "./assets/index-BahH8a4K.js",
   "./assets/index-DgXRIha-.css",
   "./engine/stockfish.js",
   "./engine/stockfish.wasm",
