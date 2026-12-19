@@ -1,0 +1,19 @@
+{
+  "ten": "pikafish.nnue",
+  "sha256": "071aefc0730e124876a97609a4a75624d62fa5d3155858c9646a1a8272e9e458",
+  "kichThuoc": 50308806,
+  "phan": [
+    "pikafish.nnue.part00",
+    "pikafish.nnue.part01",
+    "pikafish.nnue.part02",
+    "pikafish.nnue.part03",
+    "pikafish.nnue.part04",
+    "pikafish.nnue.part05",
+    "pikafish.nnue.part06",
+    "pikafish.nnue.part07",
+    "pikafish.nnue.part08",
+    "pikafish.nnue.part09",
+    "pikafish.nnue.part10"
+  ],
+  "ghiChu": "Mạng NNUE chính thức của Pikafish (master-net, tải ngày 2026-12-19), chia 11 phần để tải lên GitHub qua trình duyệt (mỗi tệp 5 MB). Giấy phép: engine/pikafish/NNUE-License.md"
+}

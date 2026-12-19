@@ -5,10 +5,14 @@
  * - Bản mới được tải ngầm, chỉ áp dụng khi anh bấm "Cập nhật ngay".
  * Hai dòng VERSION và PRECACHE được scripts/finish-build.mjs điền khi đóng gói.
  */
-const VERSION = '1.7.1-8de081eba7';
+const VERSION = '1.8.0-527ca030f4';
 const PRECACHE = [
-  "./assets/index-BahH8a4K.js",
-  "./assets/index-DgXRIha-.css",
+  "./assets/index-DhAi2jMa.js",
+  "./assets/index-Rus2yMQ_.css",
+  "./engine/net/net.json",
+  "./engine/pikafish/pikafish.js",
+  "./engine/pikafish/pikafish.wasm",
+  "./engine/pikafish/worker.js",
   "./engine/stockfish.js",
   "./engine/stockfish.wasm",
   "./engine/stockfish.worker.js",
@@ -60,6 +64,8 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  // Các phần mạng NNUE của Pikafish (50 MB) do ứng dụng tự tải và lưu riêng (netStore.ts)
+  if (/\/engine\/net\/[^/]+\.part\d+$/.test(url.pathname)) return;
   event.respondWith(
     (async () => {
       const cache = await caches.open(CACHE);
