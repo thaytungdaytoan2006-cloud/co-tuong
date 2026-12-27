@@ -5,10 +5,10 @@
  * - Bản mới được tải ngầm, chỉ áp dụng khi anh bấm "Cập nhật ngay".
  * Hai dòng VERSION và PRECACHE được scripts/finish-build.mjs điền khi đóng gói.
  */
-const VERSION = '1.13.1-b07bedd631';
+const VERSION = '1.14.0-3b5b9e168c';
 const PRECACHE = [
-  "./assets/index-B0ghDkpA.js",
   "./assets/index-BDpRmvQF.css",
+  "./assets/index-l5PcB--g.js",
   "./engine/net/net.json",
   "./engine/pikafish/pikafish.js",
   "./engine/pikafish/pikafish.wasm",
